@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3875-construct-uniform-parity-array-i) |
 ## Enumeration
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3875-construct-uniform-parity-array-i) |
 ## Prefix Sum
 |  |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Stack
 |  |
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0860-lemonade-change) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
