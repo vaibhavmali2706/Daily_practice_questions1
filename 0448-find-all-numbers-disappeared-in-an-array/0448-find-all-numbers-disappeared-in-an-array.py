@@ -1,9 +1,8 @@
 class Solution:
-    def findDisappearedNumbers(self, nums: List[int]) -> List[int]:
+    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:
         n = len(nums)
-        s=set(nums)
-        result = [] 
-        for i in range(1, n + 1):
-            if i not in s:
-                result.append(i)
-        return result
+        present = [False] * (n+1)
+        r = []
+        for v in nums:
+            present[v] = True                 
+        return [i for i in range(1, n+1) if not present[i]]
