@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0055-jump-game) |
 | [0198-house-robber](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0198-house-robber) |
+| [0209-minimum-size-subarray-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0238-product-of-array-except-self) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1991-find-the-middle-index-in-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1991-find-the-middle-index-in-array) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0035-search-insert-position) |
+| [0209-minimum-size-subarray-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0633-sum-of-square-numbers) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -298,4 +301,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1492-the-kth-factor-of-n) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
