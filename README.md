@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0819-most-common-word](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0819-most-common-word) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0896-monotonic-array) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0633-sum-of-square-numbers) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Interactive
@@ -313,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
