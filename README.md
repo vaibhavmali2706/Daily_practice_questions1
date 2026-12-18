@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0035-search-insert-position) |
+| [0041-first-missing-positive](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0048-rotate-image) |
 | [0055-jump-game](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0055-jump-game) |
 | [0162-find-peak-element](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0162-find-peak-element) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0142-linked-list-cycle-ii) |
 | [0409-longest-palindrome](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0409-longest-palindrome) |
