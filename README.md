@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2206-divide-array-into-equal-pairs](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2206-divide-array-into-equal-pairs) |
+| [2706-buy-two-chocolates](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2706-buy-two-chocolates) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2706-buy-two-chocolates](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2706-buy-two-chocolates) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3992-rearrange-string-to-avoid-character-pair) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0860-lemonade-change) |
+| [2706-buy-two-chocolates](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2706-buy-two-chocolates) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
