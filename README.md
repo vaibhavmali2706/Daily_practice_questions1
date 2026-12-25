@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0048-rotate-image) |
+| [0231-power-of-two](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0231-power-of-two) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0633-sum-of-square-numbers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0633-sum-of-square-numbers) |
 | [1492-the-kth-factor-of-n](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/1492-the-kth-factor-of-n) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0231-power-of-two](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0231-power-of-two) |
 | [0645-set-mismatch](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0645-set-mismatch) |
 | [2206-divide-array-into-equal-pairs](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2206-divide-array-into-equal-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/2351-first-letter-to-appear-twice) |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/0234-palindrome-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vaibhavmali2706/Daily_practice_questions1/tree/master/3483-unique-3-digit-even-numbers) |
 ## Number Theory
