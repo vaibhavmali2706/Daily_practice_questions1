@@ -1,13 +1,10 @@
 class Solution:
     def duplicateNumbersXOR(self, nums: List[int]) -> int:
-        dict = {}
-        for i in nums:
-            if i in dict:
-                dict[i] += 1
-            else:
-                dict[i] = 1
         res = 0
-        for key, value in dict.items():
-            if value == 2:
-                res = res ^ key
+        seen = set()
+        for i in nums:
+            if i in seen:
+                res = res ^ i
+            else:
+                seen.add(i)
         return res
